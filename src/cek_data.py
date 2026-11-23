@@ -1,15 +1,22 @@
+from pathlib import Path
 import pandas as pd
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_PATH = BASE_DIR / "data" / "2_heart_bersih.csv"
+
 # Cara membaca data dengan menyimpan variabel
-#df = pd.read_csv("heart.csv", sep=",") --ini sebelum dataset dibersihkan 
-df = pd.read_csv("heart_bersih.csv", sep=",")
+# df = pd.read_csv(BASE_DIR / "data" / "heart.csv", sep=",")
 #print(df.shape)
+
+df = pd.read_csv(DATA_PATH, sep= ",")
+
 
 # melihat 5 baris pertama
 #print(df.head())
 
 #CEK KESEHATAN DATA
 df.info()
+
 #Mendeteksi Missing Value
 print("=== 1. Missing values ===")
 print(df.isna().sum())
