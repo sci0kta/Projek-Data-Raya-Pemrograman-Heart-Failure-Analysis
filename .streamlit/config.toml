@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#F48FB1"            # Soft pink untuk aksen tombol/slider
+backgroundColor = "#F8FBFF"         # Soft light blue-white background
+secondaryBackgroundColor = "#FFF5F8" # Soft blush pink untuk sidebar
+textColor = "#2B3A4A"               # Dark slate blue agar tetap kontras & mudah dibaca
+font = "sans serif"
