@@ -1,0 +1,4 @@
+ST_Slope,jumlah_pasien,total_kasus,rata_rata_risiko,porsi_kasus_pct
+Flat,459,380,0.8278867102396514,74.95
+Up,395,78,0.19746835443037974,15.38
+Down,63,49,0.7777777777777778,9.66

@@ -1,10 +1,10 @@
-from pathlib import Path
+﻿from pathlib import Path
 import pandas as pd
 
 # Menentukan folder root proyek (naik dua tingkat dari lokasi skrip di folder src/)
 BASE_DIR = Path(__file__).resolve().parent.parent
-# Menentukan path file dataset hasil akhir di dalam subfolder "hasil akhir"
-DATA_PATH = BASE_DIR / "data" / "hasil akhir" / "heart_bersih.csv"
+# Menentukan path file dataset hasil akhir di dalam subfolder "hasil akhir pembersihan"
+DATA_PATH = BASE_DIR / "data" / "hasil akhir pembersihan" / "heart_bersih.csv"
 
 # Contoh alternatif jika ingin membaca dataset mentah sebelum dibersihkan:
 # df = pd.read_csv(BASE_DIR / "data" / "mentah" / "heart.csv", sep=",")

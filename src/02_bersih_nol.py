@@ -8,7 +8,7 @@ INPUT_PATH = BASE_DIR / "data" / "langkah_pembersihan" / "01_heart_no_duplikat.c
 # Menentukan lokasi file output langkah ke-2 di subfolder langkah_pembersihan/
 OUTPUT_PATH = BASE_DIR / "data" / "langkah_pembersihan" / "02_heart_no_nol.csv"
 # Menentukan lokasi file hasil akhir (heart_bersih.csv) di subfolder hasil akhir/
-FINAL_OUTPUT_PATH = BASE_DIR / "data" / "hasil akhir" / "heart_bersih.csv"
+FINAL_OUTPUT_PATH = BASE_DIR / "data" / "hasil akhir pembersihan" / "heart_bersih.csv"
 
 # Membaca dataset hasil pembersihan duplikat ke dalam DataFrame pandas
 df = pd.read_csv(INPUT_PATH)
